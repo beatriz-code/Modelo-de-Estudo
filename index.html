@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard de Estudo: VW 32.360</title>
+    <style>
+        :root {
+            --primary-color: #004a99; /* Azul VW */
+            --secondary-color: #d32f2f; /* Vermelho Destaque */
+            --bg-color: #f4f7f6;
+            --text-color: #333;
+            --white: #ffffff;
+            --shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: var(--bg-color);
+            margin: 0;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: var(--white);
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: var(--shadow);
+        }
+
+        header {
+            text-align: center;
+            border-bottom: 3px solid var(--secondary-color);
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+        }
+
+        h1 { color: var(--primary-color); margin: 0; font-size: 1.8rem; }
+        h2 { color: var(--primary-color); border-left: 5px solid var(--secondary-color); padding-left: 15px; margin-top: 40px; }
+        h3 { color: #34495e; margin-top: 25px; }
+
+        .section { margin-bottom: 30px; }
+
+        .accordion {
+            background-color: #f8f9fa;
+            color: #444;
+            cursor: pointer;
+            padding: 18px;
+            width: 100%;
+            text-align: left;
+            border: 1px solid #ddd;
+            outline: none;
+            transition: 0.3s;
+            border-radius: 8px;
+            margin-bottom: 10px;
+            font-weight: bold;
+            font-size: 16px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .active, .accordion:hover { 
+            background-color: #f1f1f1; 
+            border-color: var(--secondary-color);
+        }
+
+        .panel {
+            padding: 0 25px;
+            background-color: white;
+            display: none;
+            overflow: hidden;
+            border-left: 3px solid var(--secondary-color);
+            margin-bottom: 20px;
+            animation: fadeIn 0.3s ease-in-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .highlight {
+            background-color: #e3f2fd;
+            padding: 20px;
+            border-radius: 8px;
+            border-left: 4px solid var(--secondary-color);
+            margin: 15px 0;
+        }
+
+        ul { padding-left: 20px; }
+        li { margin-bottom: 10px; }
+
+        .footer-note {
+            font-style: italic;
+            font-size: 0.9em;
+            color: #7f8c8d;
+            margin-top: 50px;
+            text-align: center;
+            border-top: 1px solid #eee;
+            padding-top: 20px;
+        }
+
+        @media (max-width: 600px) {
+            .container { padding: 20px; }
+            h1 { font-size: 1.4rem; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>🚚 Modelo de Estudo: VW 32.360 (2023) - Dominando o Produto e as Objeções</h1>
+    </header>
+
+    <div class="section">
+        <h2>1. Conhecendo o VW 32.360: Pontos-Chave para o Vendedor</h2>
+        
+        <h3>1.1. Perfil do Veículo</h3>
+        <ul>
+            <li><strong>Segmento:</strong> Caminhão Pesado / Vocacional (Constellation).</li>
+            <li><strong>Motorização:</strong> Cummins ISL 8.9L, 360 cv, torque de 1.600 Nm (Padrão de Emissões Euro 6).</li>
+            <li><strong>Público-alvo:</strong> Agronegócio (transporte de grãos/cana), construção civil, indústria madeireira e transportadores de cargas pesadas que buscam robustez e baixo TCO.</li>
+            <li><strong>Principais Versões e Diferenciais (2023):</strong> 
+                <ul>
+                    <li><strong>Transmissão V-Tronic:</strong> Automatizada ZF de 12 marchas, focada no conforto e padronização de consumo.</li>
+                    <li><strong>Tecnologia Euro 6:</strong> Uso de Arla 32 com sistema SCR/DPF para alta eficiência ambiental e energética.</li>
+                </ul>
+            </li>
+            <li><strong>Tração 6x4:</strong> Capacidade superior de tração para operações severas e terrenos de baixa aderência.</li>
+        </ul>
+
+        <h3>1.2. Principais Atributos e Benefícios</h3>
+        <ul>
+            <li><strong>Robustez Incomparável:</strong> Chassi reforçado, ideal para o trabalho duro (o "tanque de guerra" da categoria).</li>
+            <li><strong>Conforto do Motorista:</strong> Cabine Constellation com excelente ergonomia, reduzindo a fadiga em longas jornadas.</li>
+            <li><strong>Economia Operacional:</strong> Motor Cummins Euro 6 entrega alto torque em baixas rotações, otimizando o consumo de diesel.</li>
+            <li><strong>Segurança Ativa:</strong> Equipado de série com freios ABS/EBD, controle de tração (ASR) e assistente de partida em rampa.</li>
+            <li><strong>Valor de Revenda:</strong> Alta liquidez no mercado de seminovos e a maior rede de assistência técnica do Brasil.</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>2. Objeções Comuns e Como Contornar 🛡️</h2>
+        <p>Aqui estão as objeções mais frequentes de clientes interessados no VW 32.360 (2023) e como contorná-las.</p>
+
+        <button class="accordion">2.1. "O preço de um caminhão 2023 é muito elevado." <span>+</span></button>
+        <div class="panel">
+            <h4>Entendimento:</h4>
+            <p>O cliente está focado apenas no custo inicial de aquisição e precisa enxergar o retorno sobre o investimento (ROI).</p>
+            <h4>Contorno:</h4>
+            <ul>
+                <li><strong>Foque no TCO a Longo Prazo:</strong> "Compreendo que o investimento inicial é significativo. No entanto, o VW 32.360 2023 representa um investimento estratégico. Ele vem com garantia de fábrica, o que significa zero preocupações com manutenções inesperadas nos primeiros anos."</li>
+                <li><strong>Destaque a Disponibilidade:</strong> "O custo operacional é reduzido devido à maior eficiência e menor desgaste de componentes. Um caminhão novo não para na oficina, ele passa o tempo todo gerando receita para você."</li>
+                <li><strong>Valor de Revenda:</strong> "Pense no valor de revenda superior de um caminhão único dono e com histórico completo quando você for renovar a frota."</li>
+            </ul>
+        </div>
+
+        <button class="accordion">2.2. "Tenho receio dos custos do Arla 32 e sistema Euro 6." <span>+</span></button>
+        <div class="panel">
+            <h4>Entendimento:</h4>
+            <p>Medo da complexidade tecnológica e de custos adicionais com manutenção de filtros e aditivos.</p>
+            <h4>Contorno:</h4>
+            <ul>
+                <li><strong>Tranquilize sobre a Tecnologia:</strong> "Os sistemas Euro 6 são uma exigência legal, mas a boa notícia é que essa tecnologia está madura e comprovadamente eficiente."</li>
+                <li><strong>Compensação Financeira:</strong> "O consumo de Arla 32 é otimizado e os custos são totalmente compensados pela maior eficiência de combustível (km/l) do motor Euro 6 em relação aos modelos mais antigos."</li>
+                <li><strong>Suporte de Rede:</strong> "A Volkswagen oferece uma rede de assistência técnica em todo o Brasil especializada nesses sistemas, garantindo manutenção rápida e acessível."</li>
+            </ul>
+        </div>
+
+        <button class="accordion">2.3. "Meu motorista não vai se adaptar à transmissão automatizada." <span>+</span></button>
+        <div class="panel">
+            <h4>Entendimento:</h4>
+            <p>Resistência cultural à mudança do câmbio manual para o automatizado (V-Tronic).</p>
+            <h4>Contorno:</h4>
+            <ul>
+                <li><strong>Foque no Bem-Estar e Produtividade:</strong> "A transmissão V-Tronic foi projetada exatamente para simplificar a condução e reduzir a fadiga do motorista. Muitos que experimentam não querem mais voltar para a manual!"</li>
+                <li><strong>Padronização de Consumo:</strong> "Além do conforto, a caixa automatizada garante que as trocas de marcha ocorram sempre na rotação ideal, padronizando a economia de combustível independentemente de quem está dirigindo."</li>
+                <li><strong>Treinamento Disponível:</strong> "Oferecemos entrega técnica e treinamentos que ajudam o motorista a extrair o máximo do caminhão."</li>
+            </ul>
+        </div>
+
+        <button class="accordion">2.4. "Prefiro esperar, talvez apareçam novas ofertas." <span>+</span></button>
+        <div class="panel">
+            <h4>Entendimento:</h4>
+            <p>O cliente está postergando a decisão, possivelmente aguardando uma queda irreal de preços.</p>
+            <h4>Contorno:</h4>
+            <ul>
+                <li><strong>Gere Senso de Urgência:</strong> "No mercado atual, com a alta demanda por caminhões vocacionais, esperar pode significar perder oportunidades de negócios imediatos e adiar a modernização da frota."</li>
+                <li><strong>Foque no Custo de Oportunidade:</strong> "O investimento agora permite que você comece a gerar mais receita imediatamente com um veículo de ponta, além de garantir esta condição de financiamento que temos aprovada hoje."</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Perguntas para Estudo 💡</h2>
+        <div class="highlight">
+            <p><strong>Dica para o Vendedor:</strong></p>
+            <p>"Solicite ao Gideão simulações práticas de TCO (Custo Total de Propriedade) para provar financeiramente ao cliente que o modelo 2023 é mais rentável a médio prazo."</p>
+        </div>
+
+        <h3>Tópicos Fundamentais de Aprofundamento:</h3>
+        <ul>
+            <li>Evolução dos pacotes opcionais do modelo 2015 para o 2023.</li>
+            <li>Argumentação prática durante o Test Drive da V-Tronic.</li>
+            <li>Uso de perguntas SPIN Selling focadas em rentabilidade de frota.</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>RESPOSTAS: Estratégias Avançadas 🚀</h2>
+        
+        <button class="accordion">1. 📦 Pacotes Opcionais do Caminhão (2015 vs. 2023) <span>+</span></button>
+        <div class="panel">
+            <p>A configuração do VW 32.360 evoluiu significativamente:</p>
+            <ul>
+                <li><strong>2015 (Foco no Básico):</strong> Os opcionais mais buscados eram a Cabine Leito (Teto Alto/Baixo), Ar-condicionado e Bloqueio de Diferencial. Transmissão era majoritariamente manual (Eaton).</li>
+                <li><strong>2023 (Foco em Tecnologia):</strong> 
+                    <ul>
+                        <li><strong>Pacote Highline:</strong> Acabamentos premium, painel digital e volante multifuncional.</li>
+                        <li><strong>Segurança (ADAS):</strong> Sistemas integrados de controle de estabilidade (ESC) e assistente de partida em rampa (HSA).</li>
+                        <li><strong>Telemetria (RIO):</strong> Módulo de fábrica para gestão de frota, consumo e rotas em tempo real.</li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+
+        <button class="accordion">2. 🛣️ Diferenciais de Dirigibilidade no Test Drive <span>+</span></button>
+        <div class="panel">
+            <p>No test drive do modelo 2023, o vendedor deve enfatizar características que o motorista sente na hora:</p>
+            <ul>
+                <li><strong>Suavidade da V-Tronic:</strong> Peça para o cliente notar como o caminhão desenvolve velocidade sem trancos, preservando a carga e reduzindo o desgaste físico.</li>
+                <li><strong>Torque em Baixa (Cummins ISL):</strong> "Sinta como ele responde rápido mesmo carregado; o motor Euro 6 entrega força muito mais cedo, economizando diesel."</li>
+                <li><strong>Silêncio e Ergonomia:</strong> Chame a atenção para o isolamento acústico superior da cabine Constellation 2023 e o conforto do banco a ar.</li>
+            </ul>
+        </div>
+
+        <button class="accordion">3. 💬 Perguntas Abertas (SPIN Selling) Específicas <span>+</span></button>
+        <div class="panel">
+            <p>Use estas perguntas para descobrir a "dor" do frotista ou autônomo:</p>
+            <ul>
+                <li><strong>Situação:</strong> "Como você controla o consumo de combustível e a rota dos seus caminhões hoje sem telemetria integrada?"</li>
+                <li><strong>Problema:</strong> "Você já perdeu algum contrato importante por não ter veículos atualizados com as normas ambientais Euro 6?"</li>
+                <li><strong>Implicação:</strong> "Quanto custa para o seu negócio cada dia que um caminhão antigo fica parado na oficina aguardando peças?"</li>
+                <li><strong>Necessidade:</strong> "Se você tivesse um 6x4 robusto, com garantia de fábrica, que fizesse a gestão automática de marchas para economizar diesel, como isso impactaria o seu lucro no fim do mês?"</li>
+            </ul>
+        </div>
+
+        <button class="accordion">4. 🛠️ Cuidados na Inspeção para Gerar Confiança <span>+</span></button>
+        <div class="panel">
+            <p>Para gerar autoridade e confiança, o vendedor deve detalhar a inspeção:</p>
+            <ul>
+                <li><strong>Sistema de Pós-Tratamento:</strong> "Nós verificamos rigorosamente os sensores de NOx e o filtro DPF (Euro 6) com scanner original para garantir que a emissão e o consumo estão perfeitos."</li>
+                <li><strong>Integridade do Chassi 6x4:</strong> "Em caminhões vocacionais, inspecionamos minuciosamente o chassi e a suspensão traseira (molas/balanças) para garantir que não há desgastes irregulares causados por excesso de peso."</li>
+                <li><strong>Diagnóstico da V-Tronic:</strong> "Fazemos a leitura eletrônica da transmissão automatizada para atestar a vida útil da embreagem."</li>
+            </ul>
+        </div>
+
+        <button class="accordion">5. ⚡ Gatilhos Mentais para Incentivar a Decisão Rápida <span>+</span></button>
+        <div class="panel">
+            <p>Após a demonstração, utilize estes gatilhos para acelerar o fechamento:</p>
+            <ul>
+                <li><strong>Escassez:</strong> "Caminhões Euro 6 na configuração 6x4 para pronta entrega estão raríssimos no mercado atual devido à fila de espera da fábrica. Temos essa unidade disponível agora."</li>
+                <li><strong>Autoridade:</strong> "A linha VW Constellation é líder absoluta em aplicações vocacionais. As maiores frotas do país usam este exato chassi porque a confiabilidade é indiscutível."</li>
+                <li><strong>Prova Social:</strong> "Na semana passada entregamos duas unidades iguais a esta para uma transportadora da região, e o feedback sobre a economia de diesel da V-Tronic já foi super positivo."</li>
+                <li><strong>Urgência (Financiamento):</strong> "A taxa especial de financiamento que conseguimos simular para o seu perfil do CNPJ vira no final da semana; aprovando hoje, travamos essa condição."</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="footer-note">
+        <p>Documento desenvolvido para treinamento interno da equipe de vendas G30 AI. © 2024</p>
+    </div>
+</div>
+
+<script>
+    var acc = document.getElementsByClassName("accordion");
+    var i;
+
+    for (i = 0; i < acc.length; i++) {
+        acc[i].addEventListener("click", function() {
+            this.classList.toggle("active");
+            var panel = this.nextElementSibling;
+            var icon = this.querySelector('span');
+            
+            if (panel.style.display === "block") {
+                panel.style.display = "none";
+                icon.innerText = '+';
+            } else {
+                panel.style.display = "block";
+                icon.innerText = '-';
+            }
+        });
+    }
+</script>
+
+</body>
+</html>
